@@ -5,7 +5,8 @@
 
 ## 在线体验 / 演示视频
 
-- **Live URL**：（待部署后回填）
+- **Live URL**：https://hj6098438.github.io/xiaban-zuofan-zhushou/
+- **GitHub 仓库**：https://github.com/hj6098438/xiaban-zuofan-zhushou
 - **演示视频**：（待录制后回填，3 分钟内）
 
 ## 本地运行
