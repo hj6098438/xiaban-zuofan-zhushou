@@ -1,0 +1,1 @@
+{"action":{"command":"node --check data.js && node --check app.js && node scripts/validate-data.js","type":"run-command","workingDirectory":"."},"description":"保存 data.js / app.js 时校验 JS 语法与菜品数据完整性（字段齐全、amount 为数值、steps >= 3 且带火候、id/name 不重复）","enabled":true,"name":"validate-on-save","trigger":{"filePatterns":["data.js","app.js"],"type":"file-save"}}
