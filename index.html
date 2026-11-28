@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>下班做饭助手 · 今晚吃什么</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <h1>🍳 下班做饭助手</h1>
+  <p>冰箱里有啥、只有多少时间、想吃啥口味——告诉我，今晚这一顿我给你配好。</p>
+  <p class="sub">一人食 · 用量精确到克 · 步骤带火候和时间</p>
+</header>
+
+<main>
+  <section class="panel" id="recommendSection">
+    <h2>今晚吃什么</h2>
+    <h3>冰箱里有（勾选）</h3>
+    <div id="fridgeItems" class="chips"></div>
+    <h3>还有别的食材（可选，用逗号隔开）</h3>
+    <input id="extraIngredients" type="text" placeholder="例如：香菇、腐竹、火腿肠">
+    <div class="row">
+      <label>有多少时间
+        <select id="timeLimit">
+          <option value="10">10 分钟 · 快手</option>
+          <option value="20" selected>20 分钟</option>
+          <option value="30">30 分钟</option>
+          <option value="45">45 分钟</option>
+          <option value="90">不赶时间</option>
+        </select>
+      </label>
+      <label>想吃的口味
+        <select id="tastePref">
+          <option value="不限">不限</option>
+          <option value="下饭" selected>下饭</option>
+          <option value="清淡">清淡</option>
+          <option value="辣">辣</option>
+        </select>
+      </label>
+      <button id="recommendBtn" class="btn primary">给我配一顿</button>
+    </div>
+    <div id="recommendResult"></div>
+  </section>
+
+  <section class="panel" id="planSection">
+    <h2>一周晚餐计划</h2>
+    <p>从菜品库里排 7 天晚餐：主菜不重样、口味轮着来、每顿配个素菜或汤。</p>
+    <button id="planBtn" class="btn">生成一周计划</button>
+    <div id="planResult"></div>
+  </section>
+
+  <section class="panel" id="shoppingSection">
+    <h2>购物清单</h2>
+    <p id="shoppingDishes" class="hint"></p>
+    <div id="shoppingResult"></div>
+  </section>
+</main>
+
+<footer>
+  <p>下班做饭助手 · Kiroween 2026 参赛作品（Frankenstein 类别）· 菜品库共 <span id="dishCount"></span> 道家常菜</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>document.getElementById('dishCount').textContent = DISHES.length;</script>
+</body>
+</html>
